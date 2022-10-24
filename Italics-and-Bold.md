@@ -1,1 +1,1 @@
-![g](https://github.com/manezz/Studieteknik/blob/main/markdown/1.PNG)
+![](https://github.com/manezz/Studieteknik/blob/main/markdown/1.PNG)
