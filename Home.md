@@ -12,4 +12,4 @@
 * [Lists](Lists)
 * [Paragraphs](Paragraphs)
 
-[My board](board)
+[My board](https://github.com/users/manezz/projects/2)
