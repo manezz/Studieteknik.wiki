@@ -1,6 +1,6 @@
 # Studieteknik
 
-### [Se målpind](https://github.com/manezz/Studieteknik/wiki/målpind)
+### [Se målpind](målpind)
 
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
 
