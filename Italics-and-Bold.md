@@ -1,1 +1,1 @@
-!(markdown/1.png)
+!(https://github.com/manezz/Studieteknik/blob/main/markdown/1.PNG)
