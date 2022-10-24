@@ -1,0 +1,1 @@
+![](https://github.com/manezz/Studieteknik/blob/main/markdown/5.PNG)
