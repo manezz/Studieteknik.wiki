@@ -1,3 +1,3 @@
 # Studieteknik
 
-### Målpind : [Se målpind]()
+### Målpind : [Se målpind](https://github.com/manezz/Studieteknik/wiki/målpind)
