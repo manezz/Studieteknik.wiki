@@ -16,3 +16,8 @@
 
 Softwareudviklingsmodeller:
 * Jeg ville kun bruge agile til 2 Spillet og 3 Appe men, jeg ville bruge Vandfaldsmodellen til 1 det interne software
+
+User story for søgemaskinen for H3 forløb:
+* Der ska laves et program, til læren som kan søge efter elleverne i klassen.
+Det skal gøre det nemmere, at finde eleverne i klassen.
+Man skal kunne søge efter hele, elevens fornavn og efternavn sammen.
