@@ -27,3 +27,4 @@ Ellers skal man taste et navn
 Hvis der er fejl, kan man taste igen  
 Ellers får man dataen  
 Dataen bliver hentet fra databasen
+
