@@ -29,6 +29,8 @@ Hvis der er fejl, kan man taste igen
 Ellers får man dataen  
 Dataen bliver hentet fra databasen  
 
+### Design
+
 #### Wireframe
 ![wireframe](https://github.com/manezz/Studieteknik/blob/main/markdown/wireframe.png)
 
