@@ -1,4 +1,3 @@
-#### UseCase
 ![useCase](https://github.com/manezz/Studieteknik/blob/main/markdown/useCase.png)
 En bruger taster 1, 2 eller 3  
 Hvis der er fejl, kan man taste igen  
