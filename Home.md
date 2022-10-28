@@ -19,3 +19,5 @@ Softwareudviklingsmodeller:
 
 User story for søgemaskinen for H3 forløb:
 * Der skal laves et program, som skal gøre det nemmere at finde eleverne, fagene og lærene på H3 ved at søge på dem.
+
+[useCase]()
